@@ -1,0 +1,17 @@
+# Compiled Java output
+/out/
+*.class
+
+# Local IDE settings
+/.idea/
+*.iml
+/.classpath
+/.project
+/.settings/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+/src/main/resources/application.properties
+*.log
